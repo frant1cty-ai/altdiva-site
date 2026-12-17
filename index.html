@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alt-Diva Development</title>
-<meta name="claude:search" content="Website for Alt-Diva Development, a small software and web studio in Chilliwack, BC. Lists services (custom web apps, websites, online stores, Linux and systems work, branding), past work, how a project runs, and a contact section. Bold purple look with a hand-drawn exclamation-mark logo. Also called a company site, agency landing page or freelance developer site.">
+<meta name="claude:search" content="Website for Alt-Diva Development, a small software and web studio in Chilliwack, BC. Lists services (custom web apps, websites, online stores, Linux and systems work, branding), past work (including a phone OS boot animation video and a game in progress), how a project runs, and a contact section. Bold purple look with a hand-drawn exclamation-mark logo. Also called a company site, agency landing page or freelance developer site.">
 <meta name="description" content="Alt-Diva Development builds custom web apps, websites and business tools for small businesses in Chilliwack and the Fraser Valley, BC.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -123,6 +123,10 @@ nav a.l{text-decoration:none;opacity:.85;padding:10px 0}nav a.l:hover{opacity:1;
 .proj ul{margin:0 0 14px;padding-left:20px}.proj li{margin-bottom:4px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;background:var(--lilac);border-radius:6px;padding:3px 10px}
+.ph{width:min(200px,62%);aspect-ratio:432/936;border-radius:26px;padding:7px;background:#0d0820;box-shadow:0 18px 40px #0008}
+.ph video{width:100%;height:100%;display:block;border-radius:20px;object-fit:cover;background:#000}
+.wip{display:inline-block;background:var(--yl);color:#17121f;font:600 14px Inter,sans-serif;padding:4px 12px;border-radius:999px}
+.shot .wip{margin-top:12px}
 @media(max-width:760px){.proj{grid-template-columns:1fr}}
 </style>
 <section id="work" class="band"><div class="wrap">
@@ -205,17 +209,17 @@ const P=[
   d:"A private web app a local door shop's staff use to price doors and prehung units, save quotes the whole team can see, and print a clean copy for the customer.",
   b:["Individual staff logins, with deleting quotes limited to an admin","Frame-size rules built in for interior and exterior units","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
   k:["JavaScript","Netlify","GitHub"]},
- {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",
+ {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",vid:"altos-boot",poster:"altos-boot-poster.jpg",
   d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its exclamation mark became the Alt-Diva logo.",
   b:["Light, simple Alpine Linux base","Own branding and boot screen"],
   k:["Alpine Linux","Linux"]},
- {t:"Lightning souls-like",s:"Early build · own project",c:"#24124f",big:"Dual blades",
-  d:"A third-person souls-like in Unreal Engine, with dual-wield lightning blades, an industrial lightning-harvesting city and the drowned highlands of a dead storm god.",
-  b:["Set up and built entirely through code and scripts"],
+ {t:"Lightning souls-like",s:"Work in progress · own project",c:"#24124f",big:"Dual blades",wip:1,
+  d:"A third-person souls-like in Unreal Engine, with dual-wield lightning blades, an industrial lightning-harvesting city and the drowned highlands of a dead storm god. It's still early in development, so there's nothing to play yet.",
+  b:["Being set up and built entirely through code and scripts","Combat and world design still taking shape"],
   k:["Unreal Engine","Scripting"]}
 ];
 document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
- <div class="shot" style="background:${p.c}">${esc(p.big)}</div>
+ <div class="shot" style="background:${p.c}">${p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
  <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
  <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  ${p.url?`<p><a href="${p.url}">${esc(p.url.replace("https://",""))}</a></p>`:""}
@@ -223,6 +227,7 @@ document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
 </article>`).join("");
 const T=[["Chat","You tell me what you need. I ask a lot of questions."],["Plan and quote","You get a clear plan, a price and a timeline before any work starts."],["Build","I build it and show you progress along the way, so there are no surprises."],["Launch and support","It goes live, I show you how to use it, and I stick around for fixes."]];
 document.getElementById("steps").innerHTML=T.map(([h,p],i)=>`<div><div class="n">${i+1}</div><h3>${h}</h3><p>${p}</p></div>`).join("");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video").forEach(v=>{v.removeAttribute("autoplay");v.pause();v.controls=true});
 document.getElementById("yr").textContent=new Date().getFullYear();
 }
 </script>

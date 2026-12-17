@@ -3,3 +3,6 @@ deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
     - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp altos-boot.mp4 $DEPLOYPATH
+    - /bin/cp altos-boot.webm $DEPLOYPATH
+    - /bin/cp altos-boot-poster.jpg $DEPLOYPATH
