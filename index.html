@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alt-Diva Development</title>
+<meta name="claude:search" content="Website for Alt-Diva Development, a small software and web studio in Chilliwack, BC. Lists services (custom web apps, websites, online stores, Linux and systems work, branding), past work, how a project runs, and a contact section. Bold purple look with a hand-drawn exclamation-mark logo. Also called a company site, agency landing page or freelance developer site.">
+<meta name="description" content="Alt-Diva Development builds custom web apps, websites and business tools for small businesses in Chilliwack and the Fraser Valley, BC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf9ff,#120d22);--ink:light-dark(#17121f,#f2eefb);--soft:light-dark(#5b5470,#bdb4d6);--pu:#5b2fd0;--deep:#24124f;--lilac:light-dark(#ece4ff,#1e1540);--yl:#ffdd3c;--card:light-dark(#fff,#1a1335);--line:light-dark(#e3dcf3,#2f2552)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,46px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-block;background:var(--yl);color:#17121f;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:999px;min-height:44px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--yl);outline-offset:3px}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none}
+.brand svg{width:16px;height:44px}
+.brand b{font-family:"Space Grotesk",sans-serif;font-size:21px;line-height:1}
+.brand small{display:block;font-size:13px;opacity:.75;font-weight:400}
+nav a.l{text-decoration:none;opacity:.85;padding:10px 0}nav a.l:hover{opacity:1;color:var(--yl)}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="Alt-Diva Development home"><svg viewBox="23 101 201 907" aria-hidden="true"><path d="M116 999C110 998 104 994 86 984C81 981 80 981 73 982C67 982 65 982 63 981C60 979 56 969 55 959C54 955 53 950 52 948C51 946 49 941 48 937C48 934 46 928 45 924C42 915 42 907 46 896C48 890 51 884 52 882C54 879 55 875 56 873C59 861 86 845 104 844C108 843 114 842 117 841C122 840 127 840 137 840C153 841 154 841 168 854C180 863 182 867 187 879C189 885 193 893 195 897C202 910 204 928 199 945C196 956 195 959 190 965C188 967 185 973 183 977C179 987 176 990 168 993C165 993 160 995 156 996C142 1001 125 1002 116 999ZM141 977C157 972 164 966 167 957C171 946 173 938 173 934C173 932 174 927 176 922C179 912 178 909 173 900C163 884 156 884 154 900C153 910 153 911 158 918C165 928 164 933 154 936C147 938 134 945 132 948C131 952 131 956 132 959C134 962 134 962 131 961C130 960 127 960 123 961C113 963 111 962 105 959C101 956 100 955 99 956C97 959 99 963 103 966C105 967 108 970 110 972C114 975 125 980 130 980C131 980 136 979 141 977ZM79 903C84 900 87 895 90 887C92 884 94 879 95 878C98 873 98 869 95 869C89 869 78 877 76 884C75 886 72 900 72 903C72 906 75 906 79 903ZM119 771C116 771 114 766 113 757C112 753 112 748 111 746C110 741 106 718 105 705C104 699 103 691 102 687C101 683 100 667 100 644C99 625 98 603 97 596C96 589 95 570 95 554C93 506 93 503 86 491C82 483 81 477 84 471C86 464 86 457 84 451C83 449 81 443 80 438C79 432 77 427 74 421C71 413 70 410 69 404C68 392 65 388 55 382C51 379 50 375 53 369C55 366 55 363 55 358C55 351 54 349 49 342C41 332 40 326 45 317C49 309 49 309 45 302C43 299 42 295 41 292C41 287 39 285 35 281C30 275 29 271 31 263C34 253 34 253 32 250C30 247 30 246 30 229L30 211L35 202C37 197 41 190 43 187C46 184 48 180 49 178C55 158 58 153 68 142C79 131 99 113 104 110C107 108 110 107 124 107C140 107 141 107 146 109C150 111 153 115 153 119C153 123 154 126 160 133C162 137 167 145 170 152C174 159 178 166 179 168C180 171 184 179 188 186C191 193 196 202 197 206C199 209 201 215 202 220C206 232 206 233 211 238C218 247 218 247 210 272C209 276 209 285 208 303C207 340 205 349 197 370C195 377 189 405 187 418C186 425 185 428 182 434C178 441 176 450 174 466C174 470 172 476 171 480C169 483 168 487 168 488C168 489 167 494 165 498C163 502 162 509 161 514C160 518 159 524 158 528C157 531 156 538 155 544C154 551 153 558 153 561C152 564 151 568 151 571C150 574 149 581 147 586C145 594 145 598 145 612C145 630 144 638 139 651C136 662 134 671 134 681C134 686 134 691 133 694C131 702 129 725 129 744C129 765 128 769 123 771C122 772 121 772 121 772C121 772 120 772 119 771ZM125 598C126 595 127 590 127 562C128 528 128 527 133 514C135 510 136 504 136 500L137 493L131 493C128 494 125 493 124 493C119 490 119 480 124 475C128 470 129 463 125 463C122 464 114 476 112 481C111 486 111 493 114 502C116 508 116 509 115 518C114 529 113 528 119 546C120 549 120 553 119 565C118 590 118 598 120 599C122 602 123 601 125 598ZM136 450C138 449 140 446 142 443C146 436 152 427 156 423C160 418 163 406 160 405C158 403 150 408 147 412C131 429 129 433 129 442C128 452 131 454 136 450ZM100 294C102 293 104 289 106 285C108 282 110 277 112 275C120 266 116 263 105 269C98 272 96 273 92 278C88 285 88 286 91 293C92 297 96 297 100 294ZM96 261C98 259 102 256 105 254C110 252 112 251 114 247C117 241 118 240 124 237C130 234 133 230 134 222C134 215 133 215 123 220C113 224 108 228 104 235C98 244 91 251 86 254C80 258 80 260 83 262C87 265 91 264 96 261Z" fill="#a98bff" fill-rule="evenodd"/></svg><span><b>Alt-Diva</b><small>Development</small></span></a>
+  <a class="l" href="#services">Services</a><a class="l" href="#work">Work</a><a class="l" href="#process">How it works</a><a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:12px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,60px)}
+.hero h1 span{color:var(--yl)}
+.hero p{font-size:18px;color:#d9d0f5;max-width:32em;margin:18px 0 26px}
+.hero .sub{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hero .sub a.l2{color:#fff;padding:12px 4px}
+.hero svg.art{width:100%;height:auto;display:block}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>Software with a little <span>attitude.</span></h1>
+    <p>Alt-Diva Development builds custom web apps, websites and the everyday tools small businesses actually run on. Based in Chilliwack, BC, and happy to work with anyone.</p>
+    <div class="sub"><a class="btn" href="#contact">Start a project</a><a class="l2" href="#work">See the work</a></div>
+  </div>
+  <svg class="art" viewBox="0 0 560 460" role="img" aria-label="The Alt-Diva exclamation-mark logo in front of a browser window and a phone">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#5b2fd0"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#352070"/><stop offset="1" stop-color="#2a1858"/></linearGradient>
+    </defs>
+    <circle cx="300" cy="220" r="200" fill="#2f1a66"/>
+    <ellipse cx="290" cy="430" rx="230" ry="16" fill="#120a2c" opacity=".7"/>
+    <!-- browser -->
+    <g transform="rotate(-4 170 200)">
+      <rect x="30" y="90" width="300" height="220" rx="14" fill="url(#g2)" stroke="#4d3596"/>
+      <rect x="30" y="90" width="300" height="34" rx="14" fill="#4a3290"/>
+      <circle cx="52" cy="107" r="5" fill="#ff7a8a"/><circle cx="68" cy="107" r="5" fill="#ffdd3c"/><circle cx="84" cy="107" r="5" fill="#7be3a5"/>
+      <rect x="104" y="100" width="190" height="14" rx="7" fill="#2a1858"/>
+      <text x="116" y="111" font-family="Inter,sans-serif" font-size="10" fill="#bdb4d6">altdivadevelopment.ca</text>
+      <rect x="52" y="142" width="150" height="16" rx="4" fill="#ffdd3c"/>
+      <rect x="52" y="170" width="200" height="8" rx="4" fill="#6f58b8"/><rect x="52" y="186" width="170" height="8" rx="4" fill="#6f58b8"/>
+      <rect x="52" y="214" width="80" height="70" rx="8" fill="#5b2fd0"/><rect x="142" y="214" width="80" height="70" rx="8" fill="#43278f"/><rect x="232" y="214" width="76" height="70" rx="8" fill="#43278f"/>
+      <rect x="62" y="254" width="40" height="22" rx="3" fill="#a98bff"/><rect x="152" y="244" width="50" height="6" rx="3" fill="#a98bff"/><rect x="152" y="258" width="36" height="6" rx="3" fill="#a98bff"/>
+    </g>
+    <!-- phone -->
+    <g transform="rotate(6 450 250)">
+      <rect x="390" y="130" width="130" height="250" rx="22" fill="#0d0820"/>
+      <rect x="400" y="144" width="110" height="222" rx="14" fill="#1d1242"/>
+      <rect x="412" y="160" width="86" height="12" rx="6" fill="#ffdd3c"/>
+      <rect x="412" y="184" width="86" height="56" rx="8" fill="#5b2fd0"/>
+      <rect x="412" y="250" width="40" height="40" rx="8" fill="#43278f"/><rect x="458" y="250" width="40" height="40" rx="8" fill="#43278f"/>
+      <rect x="412" y="300" width="86" height="10" rx="5" fill="#6f58b8"/><rect x="412" y="318" width="60" height="10" rx="5" fill="#6f58b8"/>
+    </g>
+    <!-- logo -->
+    <g id="logo-big">
+      <svg x="236" y="24" width="130" height="400" viewBox="23 101 201 907">
+        <path d="M116 999C110 998 104 994 86 984C81 981 80 981 73 982C67 982 65 982 63 981C60 979 56 969 55 959C54 955 53 950 52 948C51 946 49 941 48 937C48 934 46 928 45 924C42 915 42 907 46 896C48 890 51 884 52 882C54 879 55 875 56 873C59 861 86 845 104 844C108 843 114 842 117 841C122 840 127 840 137 840C153 841 154 841 168 854C180 863 182 867 187 879C189 885 193 893 195 897C202 910 204 928 199 945C196 956 195 959 190 965C188 967 185 973 183 977C179 987 176 990 168 993C165 993 160 995 156 996C142 1001 125 1002 116 999ZM141 977C157 972 164 966 167 957C171 946 173 938 173 934C173 932 174 927 176 922C179 912 178 909 173 900C163 884 156 884 154 900C153 910 153 911 158 918C165 928 164 933 154 936C147 938 134 945 132 948C131 952 131 956 132 959C134 962 134 962 131 961C130 960 127 960 123 961C113 963 111 962 105 959C101 956 100 955 99 956C97 959 99 963 103 966C105 967 108 970 110 972C114 975 125 980 130 980C131 980 136 979 141 977ZM79 903C84 900 87 895 90 887C92 884 94 879 95 878C98 873 98 869 95 869C89 869 78 877 76 884C75 886 72 900 72 903C72 906 75 906 79 903ZM119 771C116 771 114 766 113 757C112 753 112 748 111 746C110 741 106 718 105 705C104 699 103 691 102 687C101 683 100 667 100 644C99 625 98 603 97 596C96 589 95 570 95 554C93 506 93 503 86 491C82 483 81 477 84 471C86 464 86 457 84 451C83 449 81 443 80 438C79 432 77 427 74 421C71 413 70 410 69 404C68 392 65 388 55 382C51 379 50 375 53 369C55 366 55 363 55 358C55 351 54 349 49 342C41 332 40 326 45 317C49 309 49 309 45 302C43 299 42 295 41 292C41 287 39 285 35 281C30 275 29 271 31 263C34 253 34 253 32 250C30 247 30 246 30 229L30 211L35 202C37 197 41 190 43 187C46 184 48 180 49 178C55 158 58 153 68 142C79 131 99 113 104 110C107 108 110 107 124 107C140 107 141 107 146 109C150 111 153 115 153 119C153 123 154 126 160 133C162 137 167 145 170 152C174 159 178 166 179 168C180 171 184 179 188 186C191 193 196 202 197 206C199 209 201 215 202 220C206 232 206 233 211 238C218 247 218 247 210 272C209 276 209 285 208 303C207 340 205 349 197 370C195 377 189 405 187 418C186 425 185 428 182 434C178 441 176 450 174 466C174 470 172 476 171 480C169 483 168 487 168 488C168 489 167 494 165 498C163 502 162 509 161 514C160 518 159 524 158 528C157 531 156 538 155 544C154 551 153 558 153 561C152 564 151 568 151 571C150 574 149 581 147 586C145 594 145 598 145 612C145 630 144 638 139 651C136 662 134 671 134 681C134 686 134 691 133 694C131 702 129 725 129 744C129 765 128 769 123 771C122 772 121 772 121 772C121 772 120 772 119 771ZM125 598C126 595 127 590 127 562C128 528 128 527 133 514C135 510 136 504 136 500L137 493L131 493C128 494 125 493 124 493C119 490 119 480 124 475C128 470 129 463 125 463C122 464 114 476 112 481C111 486 111 493 114 502C116 508 116 509 115 518C114 529 113 528 119 546C120 549 120 553 119 565C118 590 118 598 120 599C122 602 123 601 125 598ZM136 450C138 449 140 446 142 443C146 436 152 427 156 423C160 418 163 406 160 405C158 403 150 408 147 412C131 429 129 433 129 442C128 452 131 454 136 450ZM100 294C102 293 104 289 106 285C108 282 110 277 112 275C120 266 116 263 105 269C98 272 96 273 92 278C88 285 88 286 91 293C92 297 96 297 100 294ZM96 261C98 259 102 256 105 254C110 252 112 251 114 247C117 241 118 240 124 237C130 234 133 230 134 222C134 215 133 215 123 220C113 224 108 228 104 235C98 244 91 251 86 254C80 258 80 260 83 262C87 265 91 264 96 261Z" fill="#120a2c" opacity=".55" fill-rule="evenodd" transform="translate(14 12)"/>
+        <path d="M116 999C110 998 104 994 86 984C81 981 80 981 73 982C67 982 65 982 63 981C60 979 56 969 55 959C54 955 53 950 52 948C51 946 49 941 48 937C48 934 46 928 45 924C42 915 42 907 46 896C48 890 51 884 52 882C54 879 55 875 56 873C59 861 86 845 104 844C108 843 114 842 117 841C122 840 127 840 137 840C153 841 154 841 168 854C180 863 182 867 187 879C189 885 193 893 195 897C202 910 204 928 199 945C196 956 195 959 190 965C188 967 185 973 183 977C179 987 176 990 168 993C165 993 160 995 156 996C142 1001 125 1002 116 999ZM141 977C157 972 164 966 167 957C171 946 173 938 173 934C173 932 174 927 176 922C179 912 178 909 173 900C163 884 156 884 154 900C153 910 153 911 158 918C165 928 164 933 154 936C147 938 134 945 132 948C131 952 131 956 132 959C134 962 134 962 131 961C130 960 127 960 123 961C113 963 111 962 105 959C101 956 100 955 99 956C97 959 99 963 103 966C105 967 108 970 110 972C114 975 125 980 130 980C131 980 136 979 141 977ZM79 903C84 900 87 895 90 887C92 884 94 879 95 878C98 873 98 869 95 869C89 869 78 877 76 884C75 886 72 900 72 903C72 906 75 906 79 903ZM119 771C116 771 114 766 113 757C112 753 112 748 111 746C110 741 106 718 105 705C104 699 103 691 102 687C101 683 100 667 100 644C99 625 98 603 97 596C96 589 95 570 95 554C93 506 93 503 86 491C82 483 81 477 84 471C86 464 86 457 84 451C83 449 81 443 80 438C79 432 77 427 74 421C71 413 70 410 69 404C68 392 65 388 55 382C51 379 50 375 53 369C55 366 55 363 55 358C55 351 54 349 49 342C41 332 40 326 45 317C49 309 49 309 45 302C43 299 42 295 41 292C41 287 39 285 35 281C30 275 29 271 31 263C34 253 34 253 32 250C30 247 30 246 30 229L30 211L35 202C37 197 41 190 43 187C46 184 48 180 49 178C55 158 58 153 68 142C79 131 99 113 104 110C107 108 110 107 124 107C140 107 141 107 146 109C150 111 153 115 153 119C153 123 154 126 160 133C162 137 167 145 170 152C174 159 178 166 179 168C180 171 184 179 188 186C191 193 196 202 197 206C199 209 201 215 202 220C206 232 206 233 211 238C218 247 218 247 210 272C209 276 209 285 208 303C207 340 205 349 197 370C195 377 189 405 187 418C186 425 185 428 182 434C178 441 176 450 174 466C174 470 172 476 171 480C169 483 168 487 168 488C168 489 167 494 165 498C163 502 162 509 161 514C160 518 159 524 158 528C157 531 156 538 155 544C154 551 153 558 153 561C152 564 151 568 151 571C150 574 149 581 147 586C145 594 145 598 145 612C145 630 144 638 139 651C136 662 134 671 134 681C134 686 134 691 133 694C131 702 129 725 129 744C129 765 128 769 123 771C122 772 121 772 121 772C121 772 120 772 119 771ZM125 598C126 595 127 590 127 562C128 528 128 527 133 514C135 510 136 504 136 500L137 493L131 493C128 494 125 493 124 493C119 490 119 480 124 475C128 470 129 463 125 463C122 464 114 476 112 481C111 486 111 493 114 502C116 508 116 509 115 518C114 529 113 528 119 546C120 549 120 553 119 565C118 590 118 598 120 599C122 602 123 601 125 598ZM136 450C138 449 140 446 142 443C146 436 152 427 156 423C160 418 163 406 160 405C158 403 150 408 147 412C131 429 129 433 129 442C128 452 131 454 136 450ZM100 294C102 293 104 289 106 285C108 282 110 277 112 275C120 266 116 263 105 269C98 272 96 273 92 278C88 285 88 286 91 293C92 297 96 297 100 294ZM96 261C98 259 102 256 105 254C110 252 112 251 114 247C117 241 118 240 124 237C130 234 133 230 134 222C134 215 133 215 123 220C113 224 108 228 104 235C98 244 91 251 86 254C80 258 80 260 83 262C87 265 91 264 96 261Z" fill="url(#g1)" fill-rule="evenodd"/>
+      </svg>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#services .lead{color:var(--soft);font-size:18px;max-width:40em;margin:12px 0 34px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.svc div:first-child{background:var(--pu);color:#fff;border-color:var(--pu)}
+.svc div:first-child p{color:#e6defd}
+.svc h3{font-size:22px;margin-bottom:10px}
+.svc p{margin:0;color:var(--soft)}
+</style>
+<section id="services" class="band"><div class="wrap">
+  <h2>What I can build for you</h2>
+  <p class="lead">If it runs in a browser, on a phone or on a Linux box, chances are I can make it. Here's where most projects land.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+#work{background:var(--lilac)}
+#work .lead{color:var(--soft);font-size:18px;margin:12px 0 30px;max-width:40em}
+.proj{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(18px,3vw,40px);padding:clamp(22px,3vw,34px);background:var(--card);border-radius:20px;margin-bottom:20px}
+.proj .shot{border-radius:14px;min-height:190px;display:grid;place-items:center;text-align:center;padding:20px;color:#fff;font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3vw,32px);font-weight:700}
+.proj .st{font-size:14px;font-weight:600;color:var(--pu)}
+:root[data-theme=dark] .proj .st{color:#a98bff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .proj .st{color:#a98bff}}
+.proj h3{font-size:clamp(24px,3vw,30px);margin:6px 0 10px}
+.proj p{margin:0 0 12px}
+.proj ul{margin:0 0 14px;padding-left:20px}.proj li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;background:var(--lilac);border-radius:6px;padding:3px 10px}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <h2>Work that's out in the wild</h2>
+  <p class="lead">A tool a real business runs on every day, plus a couple of builds of my own.</p>
+  <div id="projects"></div>
+</div></section>
+
+<style>
+#process .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:34px;border-top:4px solid var(--pu)}
+#process .row div{padding:22px 22px 0 0}
+#process .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pu);color:#fff;font-family:"Space Grotesk",sans-serif;font-weight:700;margin-top:-46px;margin-bottom:16px}
+#process h3{font-size:22px;margin-bottom:8px}
+#process p{margin:0;color:var(--soft)}
+</style>
+<section id="process" class="band"><div class="wrap">
+  <h2>How a project goes</h2>
+  <div class="row" id="steps"></div>
+</div></section>
+
+<style>
+#honour{background:var(--lilac)}
+#honour .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px);align-items:center}
+#honour blockquote{margin:0;font-family:"Space Grotesk",sans-serif;font-size:clamp(28px,3.6vw,42px);line-height:1.15;color:var(--pu)}
+:root[data-theme=dark] #honour blockquote{color:#c9b4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #honour blockquote{color:#c9b4ff}}
+#honour cite{display:block;font:600 16px Inter,sans-serif;color:var(--soft);margin-top:14px;font-style:normal}
+#honour h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+#honour p{margin:0 0 12px;font-size:17px}
+@media(max-width:760px){#honour .wrap{grid-template-columns:1fr}}
+</style>
+<section id="honour" class="band"><div class="wrap">
+  <blockquote>"Design should be fun. And professional. And awesome."<cite>Becca, DIVA! Design</cite></blockquote>
+  <div>
+    <h2>Carrying on DIVA! Design</h2>
+    <p>Alt-Diva Development is named in honour of DIVA! Design, the print and web design studio run by my mom, Becca. She passed away in July 2026.</p>
+    <p>She built brands and websites for her clients with a lot of heart and a lot of fun. That's the standard I'm holding this company to. The exclamation mark stays.</p>
+    <p><a href="https://divadesign.ca">Visit divadesign.ca</a></p>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--pu);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+#contact p{font-size:18px;color:#e6defd;max-width:32em}
+#contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;margin:0;font-size:18px;background:var(--deep);padding:28px;border-radius:20px}
+#contact dt{color:#bdb4d6}#contact dd{margin:0;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#bdb4d6;padding:24px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:760px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <div>
+    <h2>Got an idea? Let's make it real.</h2>
+    <p>Tell me what's slowing your business down or what you wish existed, and I'll come back with a plan and a quote.</p>
+    <a class="btn" href="mailto:hello@altdivadevelopment.ca?subject=New%20project">Email me</a>
+  </div>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:hello@altdivadevelopment.ca">hello@altdivadevelopment.ca</a></dd>
+    <dt>Owner</dt><dd>Thomas Booth-MacLean</dd>
+    <dt>Based in</dt><dd>Chilliwack, BC</dd>
+  </dl>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Alt-Diva Development</span><span>altdivadevelopment.ca</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const S=[
+ ["Custom web apps","Quoting tools, staff portals, calculators and dashboards built around how your team actually works, with logins and security done right."],
+ ["Websites","Fast, good-looking sites, hand-built or on Wix, that you can keep updating yourself."],
+ ["Online stores","Product catalogs, custom search and store setups that handle the odd cases, like items you only sell in person."],
+ ["Linux and systems","Custom Linux builds, servers and the behind-the-scenes setup that keeps things running."],
+ ["Branding and graphics","Logos, banners and social graphics, so everything you put out looks like it came from the same place."],
+ ["Hosting and upkeep","Domains, deploys and updates handled, so your site stays up and you don't have to think about it."]
+];
+document.getElementById("svc").innerHTML=S.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
+const P=[
+ {t:"Door price calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",
+  d:"A private web app a local door shop's staff use to price doors and prehung units, save quotes the whole team can see, and print a clean copy for the customer.",
+  b:["Individual staff logins, with deleting quotes limited to an admin","Frame-size rules built in for interior and exterior units","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
+  k:["JavaScript","Netlify","GitHub"]},
+ {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",
+  d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its exclamation mark became the Alt-Diva logo.",
+  b:["Light, simple Alpine Linux base","Own branding and boot screen"],
+  k:["Alpine Linux","Linux"]},
+ {t:"Lightning souls-like",s:"Early build · own project",c:"#24124f",big:"Dual blades",
+  d:"A third-person souls-like in Unreal Engine, with dual-wield lightning blades, an industrial lightning-harvesting city and the drowned highlands of a dead storm god.",
+  b:["Set up and built entirely through code and scripts"],
+  k:["Unreal Engine","Scripting"]}
+];
+document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
+ <div class="shot" style="background:${p.c}">${esc(p.big)}</div>
+ <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
+ <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ ${p.url?`<p><a href="${p.url}">${esc(p.url.replace("https://",""))}</a></p>`:""}
+ <div class="tags">${p.k.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>
+</article>`).join("");
+const T=[["Chat","You tell me what you need. I ask a lot of questions."],["Plan and quote","You get a clear plan, a price and a timeline before any work starts."],["Build","I build it and show you progress along the way, so there are no surprises."],["Launch and support","It goes live, I show you how to use it, and I stick around for fixes."]];
+document.getElementById("steps").innerHTML=T.map(([h,p],i)=>`<div><div class="n">${i+1}</div><h3>${h}</h3><p>${p}</p></div>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
