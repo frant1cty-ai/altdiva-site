@@ -213,7 +213,7 @@ const P=[
   d:"A private web app a local shop's staff use to price custom orders, save quotes the whole team can see, and print a clean copy for the customer.",
   b:["Individual staff logins, with deleting quotes limited to an admin","The shop's own sizing and pricing rules built in, so every quote comes out right","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
   k:["JavaScript","Netlify","GitHub"]},
- {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",vid:"altos-boot",poster:"altos-boot-poster.jpg",
+ {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",vid:"altos-boot",url:"https://github.com/frant1cty-ai/altos",ul:"See the code on GitHub",poster:"altos-boot-poster.jpg",
   d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its logo is an exclamation mark my mom drew, which is now the Alt-Diva logo too.",
   b:["Light, simple Alpine Linux base","Own branding and boot screen"],
   k:["Alpine Linux","Linux"]},
@@ -226,7 +226,7 @@ document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
  <div class="shot" style="background:${p.c}">${p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
  <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
  <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
- ${p.url?`<p><a href="${p.url}">${esc(p.url.replace("https://",""))}</a></p>`:""}
+ ${p.url?`<p><a href="${p.url}">${esc(p.ul||p.url.replace("https://",""))}</a></p>`:""}
  <div class="tags">${p.k.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>
 </article>`).join("");
 const T=[["Chat","You tell me what you need. I ask a lot of questions."],["Plan and quote","You get a clear plan, a price and a timeline before any work starts."],["Build","I build it and show you progress along the way, so there are no surprises."],["Launch and support","It goes live, I show you how to use it, and I stick around for fixes."]];
