@@ -6,3 +6,7 @@ deployment:
     - /bin/cp altos-boot.mp4 $DEPLOYPATH
     - /bin/cp altos-boot.webm $DEPLOYPATH
     - /bin/cp altos-boot-poster.jpg $DEPLOYPATH
+    - /bin/cp favicon.svg $DEPLOYPATH
+    - /bin/cp favicon-32.png $DEPLOYPATH
+    - /bin/cp favicon.ico $DEPLOYPATH
+    - /bin/cp apple-touch-icon.png $DEPLOYPATH
