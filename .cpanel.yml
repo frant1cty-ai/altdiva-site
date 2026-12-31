@@ -10,3 +10,6 @@ deployment:
     - /bin/cp favicon-32.png $DEPLOYPATH
     - /bin/cp favicon.ico $DEPLOYPATH
     - /bin/cp apple-touch-icon.png $DEPLOYPATH
+    - /bin/cp quote-calc.svg $DEPLOYPATH
+    - /bin/cp last-lineman.jpg $DEPLOYPATH
+    - /bin/cp last-lineman.webp $DEPLOYPATH
