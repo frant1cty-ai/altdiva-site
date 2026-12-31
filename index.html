@@ -132,6 +132,7 @@ nav a.l{text-decoration:none;opacity:.85;padding:10px 0}nav a.l:hover{opacity:1;
 .ph video{width:100%;height:100%;display:block;border-radius:20px;object-fit:cover;background:#000}
 .wip{display:inline-block;background:var(--yl);color:#17121f;font:600 14px Inter,sans-serif;padding:4px 12px;border-radius:999px}
 .shot .wip{margin-top:12px}
+.proj .pic{width:100%;height:auto;display:block}
 @media(max-width:760px){.proj{grid-template-columns:1fr}}
 </style>
 <section id="work" class="band"><div class="wrap">
@@ -209,7 +210,7 @@ const S=[
 ];
 document.getElementById("svc").innerHTML=S.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
 const P=[
- {t:"Quote calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",
+ {t:"Quote calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",img:"quote-calc.svg",ia:"A quote calculator screen with size and option fields, a price summary and total, and a printed quote beside it",
   d:"A private web app a local shop's staff use to price custom orders, save quotes the whole team can see, and print a clean copy for the customer.",
   b:["Individual staff logins, with deleting quotes limited to an admin","The shop's own sizing and pricing rules built in, so every quote comes out right","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
   k:["JavaScript","Netlify","GitHub"]},
@@ -223,7 +224,7 @@ const P=[
   k:["Unreal Engine","C++","Python"]}
 ];
 document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
- <div class="shot" style="background:${p.c}">${p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
+ <div class="shot" style="background:${p.c}">${p.img?`<img class="pic" src="${p.img}" alt="${esc(p.ia)}" width="520" height="380" loading="lazy">`:p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
  <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
  <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  ${p.url?`<p><a href="${p.url}">${esc(p.ul||p.url.replace("https://",""))}</a></p>`:""}
