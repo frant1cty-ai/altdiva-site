@@ -213,9 +213,14 @@ const S=[
 ];
 document.getElementById("svc").innerHTML=S.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
 const P=[
- {t:"Quote calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",img:"quote-calc.svg",iw:520,ih:380,ia:"A quote calculator screen with size and option fields, a price summary and total, and a printed quote beside it",
-  d:"A private web app a local shop's staff use to price custom orders, save quotes the whole team can see, and print a clean copy for the customer.",
-  b:["Individual staff logins, with deleting quotes limited to an admin","The shop's own sizing and pricing rules built in, so every quote comes out right","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
+ {t:"Custom Quoting & Order Management",s:"In daily use · local building-materials business",c:"#7a4f2a",big:"Quotes and orders",img:"quote-calc.svg",iw:520,ih:380,ia:"A staff quoting screen with size and option fields, a price summary and total, and a printed quote beside it",
+  d:"A custom staff web app that turns complex door-pricing rules into consistent multi-door quotes and clear order forms, with saved quotes the whole team can access.",
+  b:[["Pricing rules built in","The business's own door sizing, configuration and pricing rules are part of the workflow, so staff don't have to work them out by hand and quotes stay consistent no matter who writes them."],
+   ["Whole jobs in one quote","Add as many doors as the job needs, each set up its own way, and get one quote that covers all of them."],
+   ["Shared quote history","Saved quotes are there for the whole team, so anyone can pull up a customer's quote, not just the person who wrote it."],
+   ["Customer-ready quotes and order forms","Every quote prints as a clean copy for the customer, plus an internal order form with the details the team needs to put the order through."],
+   ["Staff logins and admin controls","Everyone signs in with their own account, and the bigger actions, like deleting quotes or changing prices, stay with the admin."],
+   ["Pricing updates and backups","When prices change, the admin updates them right in the app, and saved quotes are backed up so the history isn't lost."]],
   k:["JavaScript","Netlify","GitHub"]},
  {t:"AltOS",s:"In progress · own project",c:"#5b2fd0",big:"AltOS",vid:"altos-boot",url:"https://github.com/frant1cty-ai/altos",ul:"See the code on GitHub",poster:"altos-boot-poster.jpg",
   d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its logo is an exclamation mark my mom drew, which is now the Alt-Diva logo too.",
@@ -229,7 +234,7 @@ const P=[
 document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
  <div class="shot${p.webp?" full":""}" style="background:${p.c}">${p.img?`${p.webp?`<picture><source srcset="${p.webp}" type="image/webp">`:""}<img class="pic${p.webp?" photo":""}" src="${p.img}" alt="${esc(p.ia)}" width="${p.iw}" height="${p.ih}" loading="lazy">${p.webp?`</picture>`:""}${p.wip?`<span class="wip">Work in progress</span>`:""}`:p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
  <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
- <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <ul>${p.b.map(x=>`<li>${Array.isArray(x)?`<strong>${esc(x[0])}.</strong> ${esc(x[1])}`:esc(x)}</li>`).join("")}</ul>
  ${p.url?`<p><a href="${p.url}">${esc(p.ul||p.url.replace("https://",""))}</a></p>`:""}
  <div class="tags">${p.k.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>
 </article>`).join("");
