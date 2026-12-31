@@ -133,7 +133,10 @@ nav a.l{text-decoration:none;opacity:.85;padding:10px 0}nav a.l:hover{opacity:1;
 .wip{display:inline-block;background:var(--yl);color:#17121f;font:600 14px Inter,sans-serif;padding:4px 12px;border-radius:999px}
 .shot .wip{margin-top:12px}
 .proj .pic{width:100%;height:auto;display:block}
-@media(max-width:760px){.proj{grid-template-columns:1fr}}
+.proj .shot.full{padding:0;position:relative;overflow:hidden;display:block}
+.proj .shot.full picture,.proj .shot.full .photo{display:block;width:100%;height:100%;min-height:190px;object-fit:cover;object-position:45% 50%}
+.proj .shot.full .wip{position:absolute;left:14px;bottom:14px;margin:0}
+@media(max-width:760px){.proj{grid-template-columns:1fr}.proj .shot.full{aspect-ratio:1280/660;min-height:0}.proj .shot.full .wip{font-size:12px;padding:3px 10px;left:8px;bottom:8px}}
 </style>
 <section id="work" class="band"><div class="wrap">
   <h2>Work that's out in the wild</h2>
@@ -210,7 +213,7 @@ const S=[
 ];
 document.getElementById("svc").innerHTML=S.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
 const P=[
- {t:"Quote calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",img:"quote-calc.svg",ia:"A quote calculator screen with size and option fields, a price summary and total, and a printed quote beside it",
+ {t:"Quote calculator",s:"In daily use · staff web app",c:"#7a4f2a",big:"Quote in seconds",img:"quote-calc.svg",iw:520,ih:380,ia:"A quote calculator screen with size and option fields, a price summary and total, and a printed quote beside it",
   d:"A private web app a local shop's staff use to price custom orders, save quotes the whole team can see, and print a clean copy for the customer.",
   b:["Individual staff logins, with deleting quotes limited to an admin","The shop's own sizing and pricing rules built in, so every quote comes out right","Price editing that asks for the admin password again","Deployed from GitHub to Netlify and locked down for security"],
   k:["JavaScript","Netlify","GitHub"]},
@@ -218,13 +221,13 @@ const P=[
   d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its logo is an exclamation mark my mom drew, which is now the Alt-Diva logo too.",
   b:["Light, simple Alpine Linux base","Own branding and boot screen"],
   k:["Alpine Linux","Linux"]},
- {t:"The Last Lineman",s:"Work in progress · own project",c:"#24124f",big:"The Last Lineman",wip:1,
+ {t:"The Last Lineman",s:"Work in progress · own project",c:"#24124f",big:"The Last Lineman",wip:1,img:"last-lineman.jpg",webp:"last-lineman.webp",iw:1280,ih:660,ia:"Screenshot from The Last Lineman: the Lineman, in a long orange coat and wide-brimmed hat, stands on wet stone tiles in the rain as lightning strikes down and arcs across the floor towards four hooded enemies",
   d:"A third-person roguelike in Unreal Engine. You play a lineman struck by a dead storm god's lightning, fighting through a flooded industrial city with two electrified hook knives. It has a Gothic, cel-shaded look with lightning everywhere. The first playable build is done, and the first boss is next.",
   b:["Generated floors of connected rooms, and a run ends when you die","Lock-on combat built for combos, with a front-flip heavy finisher","At full charge the Lineman turns into the Blackbird, faster and harder-hitting until the charge runs out","Power-ups found in a run that stack and set each other off","Built entirely through code and scripts, 3D models included"],
   k:["Unreal Engine","C++","Python"]}
 ];
 document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
- <div class="shot" style="background:${p.c}">${p.img?`<img class="pic" src="${p.img}" alt="${esc(p.ia)}" width="520" height="380" loading="lazy">`:p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
+ <div class="shot${p.webp?" full":""}" style="background:${p.c}">${p.img?`${p.webp?`<picture><source srcset="${p.webp}" type="image/webp">`:""}<img class="pic${p.webp?" photo":""}" src="${p.img}" alt="${esc(p.ia)}" width="${p.iw}" height="${p.ih}" loading="lazy">${p.webp?`</picture>`:""}${p.wip?`<span class="wip">Work in progress</span>`:""}`:p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
  <div><div class="st">${esc(p.s)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
  <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
  ${p.url?`<p><a href="${p.url}">${esc(p.ul||p.url.replace("https://",""))}</a></p>`:""}
