@@ -217,10 +217,10 @@ const P=[
   d:"A custom operating system for my phone, built on Alpine Linux, with its own boot animation. Its logo is an exclamation mark my mom drew, which is now the Alt-Diva logo too.",
   b:["Light, simple Alpine Linux base","Own branding and boot screen"],
   k:["Alpine Linux","Linux"]},
- {t:"Lightning souls-like",s:"Work in progress · own project",c:"#24124f",big:"Dual blades",wip:1,
-  d:"A third-person souls-like in Unreal Engine, with dual-wield lightning blades, an industrial lightning-harvesting city and the drowned highlands of a dead storm god. It's still early in development, so there's nothing to play yet.",
-  b:["Being set up and built entirely through code and scripts","Combat and world design still taking shape"],
-  k:["Unreal Engine","Scripting"]}
+ {t:"The Last Lineman",s:"Work in progress · own project",c:"#24124f",big:"The Last Lineman",wip:1,
+  d:"A third-person roguelike in Unreal Engine. You play a lineman struck by a dead storm god's lightning, fighting through a flooded industrial city with two electrified hook knives. It has a Gothic, cel-shaded look with lightning everywhere. The first playable build is done, and the first boss is next.",
+  b:["Generated floors of connected rooms, and a run ends when you die","Lock-on combat built for combos, with a front-flip heavy finisher","At full charge the Lineman turns into the Blackbird, faster and harder-hitting until the charge runs out","Power-ups found in a run that stack and set each other off","Built entirely through code and scripts, 3D models included"],
+  k:["Unreal Engine","C++","Python"]}
 ];
 document.getElementById("projects").innerHTML=P.map(p=>`<article class="proj">
  <div class="shot" style="background:${p.c}">${p.vid?`<div class="ph"><video poster="${p.poster}" autoplay muted loop playsinline preload="metadata" aria-label="AltOS boot animation"><source src="${p.vid}.webm" type="video/webm"><source src="${p.vid}.mp4" type="video/mp4"></video></div>`:`<div>${esc(p.big)}${p.wip?`<br><span class="wip">Work in progress</span>`:""}</div>`}</div>
