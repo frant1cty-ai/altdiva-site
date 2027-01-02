@@ -13,3 +13,6 @@ deployment:
     - /bin/cp quote-calc.svg $DEPLOYPATH
     - /bin/cp last-lineman.jpg $DEPLOYPATH
     - /bin/cp last-lineman.webp $DEPLOYPATH
+    - /bin/cp last-lineman-city.webp $DEPLOYPATH
+    - /bin/cp last-lineman-god.webp $DEPLOYPATH
+    - /bin/cp last-lineman-workshop.webp $DEPLOYPATH
